@@ -4,7 +4,7 @@
    <tr>
       <th align="center">
          <img width="380" height="1">
-         <a href="https://www.thecompaniesapi.com/"><img src="https://www.jaimelesstartups.fr/wp-content/uploads/2020/08/prospectwith.png" width="200px"/></a>
+         <a href="https://www.thecompaniesapi.com/"><img src="https://pbs.twimg.com/profile_images/1276611068161331200/oi5s0Hpm_400x400.png" width="200px"/></a>
          <p>The API to search or enrich companies</p>
       </th>
       <th align="center">
